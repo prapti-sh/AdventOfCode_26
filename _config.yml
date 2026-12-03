@@ -1,0 +1,10 @@
+title: Advent of Code 2026 Solutions in Python
+description: Daily Advent of Code 2026 solutions in Python, with the approach and time complexity explained for each day.
+url: https://prapti-sh.github.io
+baseurl: /AdventOfCode_26
+theme: jekyll-theme-cayman
+plugins:
+  - jekyll-sitemap
+  - jekyll-seo-tag
+exclude:
+  - "**/input.txt"
